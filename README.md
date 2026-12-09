@@ -14,7 +14,7 @@ A reusable Django app for GDPR-oriented cookie **consent UI**: banner, detailed 
 ## Features
 
 - Cookie banner (accept all, decline all, open settings)
-- Settings modal with toggles for analytics and advertising (in addition to necessary cookies)
+- Settings modal with toggles for analytics and advertising (in addition to necessary cookies); Escape closes it without saving, like "Abbrechen"
 - Consent persisted in a cookie (`cookie-consent`)
 - **`CustomEvent('lfs:consent-changed')`** so other scripts can react (e.g. Google Consent Mode via `lfs_gtm`)
 

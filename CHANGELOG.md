@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Escape closes the cookie settings dialog without saving, like the "Abbrechen" button
+
 ### Coming soon
 - Future features and improvements will be listed here
 
