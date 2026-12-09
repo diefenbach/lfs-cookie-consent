@@ -9,7 +9,7 @@ pytest.importorskip(
     "pytest_playwright", reason="pytest-playwright needs Python >= 3.10"
 )
 
-from playwright.sync_api import Page, expect  # noqa: E402
+from playwright.sync_api import Page, expect
 
 # Playwright's sync API runs an event loop in the test thread; Django's
 # live_server fixture touches the database from that thread.
