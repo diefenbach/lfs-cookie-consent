@@ -1,4 +1,5 @@
 from django.urls import path
+
 from lfs_cookie_consent.views import test_cookie_banner
 
 urlpatterns = [

@@ -17,7 +17,7 @@ class DjangoCookieManager {
     }
 
     /**
-     * Set up all event listeners for banner and modal buttons and toggles.
+     * Set up all event listeners for banner and modal buttons and toggles; Escape closes an open modal like "Abbrechen".
      */
     #setupEvents() {
         document.querySelector('#lcc-accept-all')?.addEventListener('click', () => this.#acceptAll());
@@ -25,6 +25,11 @@ class DjangoCookieManager {
         document.querySelector('#lcc-show-settings')?.addEventListener('click', () => this.showModal());
         document.querySelector('#lcc-save-settings')?.addEventListener('click', () => this.#saveSettings());
         document.querySelector('#lcc-close-modal')?.addEventListener('click', () => this.#hideModal());
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && document.querySelector('#lcc-cookie-modal')?.classList.contains('lcc-show')) {
+                this.#hideModal();
+            }
+        });
 
         // Toggle switches will be set up when modal is shown
     }
