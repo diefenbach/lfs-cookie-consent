@@ -1,6 +1,6 @@
 [project]
 name = "lfs-cookie-consent"
-version = "2.0.0"
+version = "2.0.1"
 description = "Cookie Consent App for LFS/Django"
 authors = [
     { name="Kai Diefenbach", email="kai.diefenbach@iqpp.de" }

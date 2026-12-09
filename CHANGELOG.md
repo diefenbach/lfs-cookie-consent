@@ -7,11 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
-- Escape closes the cookie settings dialog without saving, like the "Abbrechen" button
-
 ### Coming soon
 - Future features and improvements will be listed here
+
+## [2.0.1] - 2026-12-09
+### Fixed
+- Escape closes the cookie settings dialog without saving, like the "Abbrechen" button
 
 ## [1.0.2] - 2025-06-01
 ### Changed
